@@ -2,5 +2,6 @@
 include:
   - board: seeeduino_xiao_ble
     shield: moNa2_R rgbled_adapter
-    cmake-args: -DCONFIG_ZMK_USB_LOGGING=y -DCONFIG_PMW3610_LOG_LEVEL_DBG=y
+    snippet: zmk-usb-logging
+    cmake-args: -DCONFIG_PMW3610_LOG_LEVEL_DBG=y -DCONFIG_LOG_PROCESS_THREAD_STARTUP_DELAY_MS=8000
     artifact-name: moNa2_R_diagnostic
