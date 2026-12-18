@@ -50,8 +50,8 @@
             bindings = <
 &kp Q             &kp W         &kp E         &kp R             &kp T                                               &kp Y            &kp U  &lt 5 I    &kp O    &kp P
 &kp A             &kp S         &kp D         &kp F             &kp G                       &kp MINUS               &kp H            &kp J  &kp K      &kp L    &kp SQT
-&mt LEFT_SHIFT Z  &kp X         &kp C         &kp V             &kp B        &lt 4 COLON    &kp SEMICOLON           &kp N            &kp M  &kp COMMA  &kp DOT  &kp SLASH
-&kp LCTRL         &kp LEFT_WIN  &kp LEFT_ALT  &lt 4 INT_HENKAN  &lt 2 SPACE  &lt 3 SPACE    &mt LEFT_CONTROL ENTER  &lt 1 BACKSPACE                             &kp DEL
+&mt LEFT_SHIFT Z  &kp X         &kp C         &kp V             &kp B        &lt 4 COLON    &mt LEFT_CONTROL SEMICOLON           &kp N            &kp M  &kp COMMA  &kp DOT  &kp SLASH
+&kp LCTRL         &kp LEFT_WIN  &kp LEFT_ALT  &lt 4 TAB         &lt 2 CAPSLOCK &mt LEFT_SHIFT SPACE &lt 3 ENTER  &lt 1 BACKSPACE                             &kp DEL
             >;
 
             sensor-bindings =
@@ -107,8 +107,8 @@
             bindings = <
 &trans  &trans  &trans  &trans  &trans                    &trans  &trans    &trans    &trans    &trans
 &trans  &trans  &trans  &trans  &trans            &trans  &trans  &mkp MB1  &mkp MB3  &mkp MB2  &msc SCRL_UP
-&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans    &trans    &trans    &msc SCRL_DOWN
-&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans                                &trans
+&trans  &trans  &kp LC(A)  &kp LC(X)  &kp LC(C)  &kp LC(V)    &trans  &trans  &trans    &trans    &trans    &msc SCRL_DOWN
+&trans  &trans  &trans  &mkp MB1  &mkp MB3  &mkp MB2    &trans  &trans                                &trans
             >;
 
             sensor-bindings = <&scroll_up_down>;
